@@ -6,9 +6,9 @@ Responsive Web Design Certification – https://www.freecodecamp.org/certificati
 
 JavaScript Certification – https://www.freecodecamp.org/certification/emanuelemeka/javascript-v9
 
-Front-End Development Libraries Certification – 
+Front-End Development Libraries Certification – https://www.freecodecamp.org/certification/emanuelemeka/front-end-development-libraries-v9
 
-Python Certification – 
+Python Certification – https://www.freecodecamp.org/certification/emanuelemeka/python-v9
 
 Relational Databases Certification – In Progress
 
